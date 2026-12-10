@@ -1,30 +1,20 @@
-# EzQmind
+# EzQmind — AI Web, AI Agent Builder
 
-**EzQmind** adalah jasa pembuatan website, aplikasi custom, dan solusi AI untuk bisnis di Indonesia — dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
+Bisnis AI dari Indonesia, dibangun dan dijalankan sepenuhnya dari HP.
 
-🌐 **Situs resmi: [ezqmind.com](https://ezqmind.com/)**
-💬 **Konsultasi gratis via WhatsApp: [0819-1759-0410](https://wa.me/6281917590410)**
+🌐 **https://ezqmind.com** · 💬 WhatsApp **0819-1759-0410**
 
-## Yang Kami Bangun
+## Yang kami bangun
 
-- **Website bisnis** — baru, redesign, dan penguatan keamanan (hardening) dengan skor terukur
-- **Aplikasi custom** — CRM, POS/kasir, inventory, HRIS, ERP, booking, helpdesk, dan lainnya
-- **AI Website & AI agent** — website dan asisten AI yang menjawab pelanggan dari katalog bisnis Anda
-- **SEO** — agar website ditemukan di Google dan disebut mesin pencari AI
+- **EzQlab** — panel member AI: EzQcode, EzQimage, EzQmotion, EzQtell,
+  katalog 32 tool bisnis gratis
+- **Paul** — super agent AI 14 skill dalam satu agent: browsing, gambar,
+  video, animasi, talking, bug fix, search, dan lainnya
+- **AI Website** — mulai Rp500.000
+- **EzQ Bridge** — messenger privat bermerek sendiri, live + notifikasi
+- **Toolchain APK dari HP** — tanpa PC, tanpa Gradle, terbukti jadi
 
-## Produk Siap Pakai
+Standar keamanan terukur: Mozilla Observatory A+ 145/100, SSL Labs A+,
+VirusTotal 0/92. Sudah diuji pentest dan uji banjir, tetap berdiri.
 
-- **Leads Seeker** — aplikasi pencari calon pelanggan untuk tim sales
-- **CRMind** — CRM custom mengikuti alur penjualan tim Anda
-- **EzQ Laris Terus** — pendamping jualan online, sekali bayar
-
-## Standar Keamanan Terukur
-
-Setiap website dan aplikasi yang kami serahkan melewati pengujian keamanan berlapis dengan skor terukur (Mozilla Observatory A+, SSL A+). Bukan sekadar janji aman — ada angkanya.
-
-## Hubungi EzQmind
-
-- 🌐 Website: https://ezqmind.com/
-- 💬 WhatsApp: https://wa.me/6281917590410
-- 📸 Instagram: [@ezqmind](https://www.instagram.com/ezqmind)
-- 🧵 Threads: [@ezqmind](https://www.threads.net/@ezqmind)
+Etalase lengkap: https://github.com/jerosikucing-cpu/ezqmind
